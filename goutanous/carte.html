@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>La carte et réservation · Goutanous (maquette)</title>
+<meta name="theme-color" content="#0e5650">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="notice"><div class="wrap">Maquette : la réservation n'envoie rien. Les plats sont des exemples, à remplacer par votre carte et vos prix.</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html"><b>Goutanous</b><small>Cuisine créole et réunionnaise</small></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="carte.html" aria-current="page">La carte</a>
+      <a href="#reserver">Réserver</a>
+      <a href="index.html#infos">Horaires et accès</a>
+    </nav>
+    <div class="top-actions">
+      <a class="icon-btn" href="tel:+33952477730" aria-label="Appeler le 09 52 47 77 30"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      <a class="btn btn-vert btn-petit" href="#reserver">Réserver</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-titre">
+    <div class="wrap">
+      <h1>La <span>carte</span></h1>
+      <p>Midi et soir, du mardi au vendredi. Le samedi, le soir seulement.</p>
+      <nav class="sauts" aria-label="Rubriques de la carte">
+        <a href="#entrees">Pour commencer</a><a href="#caris">Caris et rougails</a><a href="#accomp">À côté</a><a href="#desserts">Desserts</a><a href="#reserver">Réserver</a>
+      </nav>
+    </div>
+  </div>
+  <div class="frise frise-vert" aria-hidden="true"></div>
+
+  <section class="carte">
+    <div class="wrap">
+      <p class="avert"><span class="ex" style="color:var(--piment)">exemple</span><span><b>Plats et prix à remplacer.</b> Votre carte n'est publiée nulle part en ligne aujourd'hui&nbsp;; ces intitulés montrent seulement la mise en page.</span></p>
+
+      <div class="rubriques">
+        <div class="rubrique" id="entrees">
+          <h2>Pour commencer</h2>
+          <ul>
+            <li><b>Samoussas</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Bouchons</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Achards de légumes</b><span class="points"></span><span class="prix">— €</span></li>
+          </ul>
+        </div>
+        <div class="rubrique" id="caris">
+          <h2>Caris et rougails</h2>
+          <p class="note">Servis avec riz blanc et grains.</p>
+          <ul>
+            <li><b>Cari du jour</b><span class="points"></span><span class="prix">— €</span><small>Selon l'ardoise</small></li>
+            <li><b>Cari poulet</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Rougail saucisses</b><span class="points"></span><span class="prix">— €</span></li>
+          </ul>
+        </div>
+        <div class="rubrique" id="accomp">
+          <h2>À côté</h2>
+          <ul>
+            <li><b>Riz blanc</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Grains du jour</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Rougail tomate</b><span class="points"></span><span class="prix">— €</span></li>
+          </ul>
+        </div>
+        <div class="rubrique" id="desserts">
+          <h2>Desserts</h2>
+          <ul>
+            <li><b>Gâteau patate</b><span class="points"></span><span class="prix">— €</span></li>
+            <li><b>Dessert du jour</b><span class="points"></span><span class="prix">— €</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="frise frise-curcuma" aria-hidden="true" style="background-color:var(--chaux)"></div>
+  <section class="resa" id="reserver">
+    <div class="wrap grille">
+      <div class="aside-resa">
+        <p class="surtitre">Réservation</p>
+        <h2>Réserver une table</h2>
+        <p>Choisissez le jour, le service et l'heure. Le restaurant confirme par SMS.</p>
+        <p>Pour un groupe ou une fête, appelez le <a class="lien" href="tel:+33952477730">09&nbsp;52&nbsp;47&nbsp;77&nbsp;30</a>.</p>
+      </div>
+
+      <form class="form" id="form" novalidate>
+        <div class="etape">
+          <b>Jour</b>
+          <div class="jours" id="jours" role="group" aria-label="Jour"></div>
+        </div>
+        <div class="etape">
+          <b>Service</b>
+          <div class="segment" role="group" aria-label="Service">
+            <button type="button" data-s="midi" aria-pressed="false">Midi</button>
+            <button type="button" data-s="soir" aria-pressed="true">Soir</button>
+          </div>
+          <div class="heures" id="heures" role="group" aria-label="Heure"></div>
+        </div>
+        <div class="etape">
+          <b>Couverts</b>
+          <div class="couverts"><output id="nb">2 personnes</output><span class="pm"><button type="button" id="moins" aria-label="Une personne de moins">−</button><button type="button" id="plus" aria-label="Une personne de plus">+</button></span></div>
+        </div>
+        <div class="champs">
+          <div class="champ"><label for="nom">Nom</label><input id="nom" autocomplete="name" placeholder="Votre nom"></div>
+          <div class="champ"><label for="tel">Téléphone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 00 00 00 00"></div>
+          <div class="champ"><label for="msg">Un mot pour le restaurant ?</label><textarea id="msg" placeholder="Anniversaire, chaise haute, terrasse…"></textarea></div>
+        </div>
+        <button class="btn btn-vert" type="submit" id="valider">Réserver</button>
+        <p class="petit">Rien n'est envoyé : c'est une maquette.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<dialog id="merci" aria-labelledby="merci-titre">
+  <h2 id="merci-titre">Demande envoyée</h2>
+  <p id="merci-texte"></p>
+  <p style="font-size:.85rem">Ceci est une maquette&nbsp;: rien n'a été envoyé. Sur le vrai site, Goutanous recevrait la demande par mail ou SMS et la confirmerait.</p>
+  <button class="btn btn-vert" type="button" id="fermer">Fermer</button>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="mark" href="index.html"><b>Goutanous</b></a>
+      <p style="margin-top:.9rem">40 avenue Félix-Faure, 69003 Lyon · <a href="tel:+33952477730">09 52 47 77 30</a> · <a href="https://www.facebook.com/goutanous.2024">Facebook</a></p>
+    </div>
+    <span class="deweto">Maquette proposée par Deweto</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Services publiés : mardi-vendredi midi et soir, samedi soir.
+  var SERV = { 2: ['midi', 'soir'], 3: ['midi', 'soir'], 4: ['midi', 'soir'], 5: ['midi', 'soir'], 6: ['soir'] };
+  var HEURES = { midi: ['12:00', '12:30', '13:00', '13:30'], soir: ['19:00', '19:30', '20:00', '20:30', '21:00', '21:30'] };
+  var J = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
+  var JL = ['dimanche', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi'];
+  var M = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  var MC = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
+  var etat = { jour: null, service: 'soir', heure: '20:00', nb: 2 };
+  var box = document.getElementById('jours'), d = new Date(), n = 0, jours = [];
+  for (var k = 0; n < 8 && k < 21; k++) {
+    var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + k);
+    if (!SERV[x.getDay()]) continue;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'jour';
+    b.innerHTML = '<small>' + (k === 0 ? 'auj.' : J[x.getDay()]) + '</small><b>' + x.getDate() + '</b><small>' + MC[x.getMonth()] + '</small>';
+    b._date = x; box.appendChild(b); jours.push(b); n++;
+  }
+  var segs = [].slice.call(document.querySelectorAll('.segment button'));
+
+  function heures() {
+    var h = document.getElementById('heures'); h.innerHTML = '';
+    HEURES[etat.service].forEach(function (t) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'heure'; b.textContent = t.replace(':', ' h ').replace(' h 00', ' h');
+      b.setAttribute('aria-pressed', t === etat.heure);
+      b.onclick = function () { etat.heure = t; heures(); };
+      h.appendChild(b);
+    });
+  }
+  function choisirJour(b) {
+    etat.jour = b._date;
+    jours.forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+    var s = SERV[b._date.getDay()];
+    segs.forEach(function (sb) { sb.disabled = s.indexOf(sb.dataset.s) < 0; });
+    if (s.indexOf(etat.service) < 0) choisirService(s[0]);
+  }
+  function choisirService(s) {
+    etat.service = s; etat.heure = HEURES[s][s === 'soir' ? 2 : 0];
+    segs.forEach(function (o) { o.setAttribute('aria-pressed', o.dataset.s === s); });
+    heures();
+  }
+  jours.forEach(function (b) { b.onclick = function () { choisirJour(b); }; });
+  segs.forEach(function (b) { b.onclick = function () { choisirService(b.dataset.s); }; });
+  function nb() { document.getElementById('nb').textContent = etat.nb + (etat.nb > 1 ? ' personnes' : ' personne'); }
+  document.getElementById('moins').onclick = function () { etat.nb = Math.max(1, etat.nb - 1); nb(); };
+  document.getElementById('plus').onclick = function () { etat.nb = Math.min(12, etat.nb + 1); nb(); };
+  choisirService('soir'); if (jours[0]) choisirJour(jours[0]); nb();
+
+  var dlg = document.getElementById('merci');
+  document.getElementById('form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var x = etat.jour;
+    document.getElementById('merci-texte').textContent = 'Table pour ' + etat.nb + ', ' + JL[x.getDay()] + ' ' + x.getDate() + ' ' + M[x.getMonth()] + ' à ' + etat.heure.replace(':', ' h ').replace(' h 00', ' h') + '.';
+    if (dlg.showModal) dlg.showModal();
+  });
+  document.getElementById('fermer').onclick = function () { dlg.close(); };
+})();
+</script>
+</body>
+</html>

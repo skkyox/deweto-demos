@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Louer le four à pizza Outdoorchef Prismo, The Gastronomie House (maquette)</title>
+<meta name="description" content="Maquette de site proposée par Deweto pour The Gastronomie House. Ce n'est pas le site officiel. Location du four à pizza : soirée 45 €, journée 55 €, week-end 95 €.">
+<meta name="theme-color" content="#17130F">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="p-four">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<p class="avis"><b>Maquette, pas le site officiel de The Gastronomie House.</b> Proposée par Deweto. Produits, prix et photos d'exemple, horaires à confirmer.</p>
+<header class="tete">
+  <a class="nom" href="index.html" aria-label="The Gastronomie House, accueil">The Gastronomie House</a>
+  <nav aria-label="Navigation principale">
+    <a href="boutique.html"><span class="lg">La boutique en ligne</span><span class="pt">Boutique</span></a>
+    <a href="four.html" aria-current="page"><span class="lg">Four à pizza</span><span class="pt">Four à pizza</span></a>
+    <a href="infos.html"><span class="lg">Horaires et accès</span><span class="pt">Nous voir</span></a>
+  </nav>
+  <a class="panier" href="coffret.html">Coffret <span data-compte>0/5</span></a>
+</header>
+<main id="contenu">
+
+<section class="four">
+  <div class="f-photo"><img src="img/pizza.jpg" width="1200" height="800" alt="Pizza devant les flammes, photo d'exemple"><small class="pe">Photo d'exemple</small></div>
+  <form id="four" novalidate>
+    <h1>Le four à pizza, chez vous</h1>
+    <p>L'Outdoorchef Prismo cuit vite, sur une pierre rotative de 42 cm. De quoi faire une vraie soirée pizza entre amis.</p>
+    <fieldset class="formules"><legend>Pour combien de temps ? <small>prix du site</small></legend>
+      <label><input type="radio" name="formule" value="Soirée" data-prix="45" checked><span><b>Soirée</b>45 €</span></label>
+      <label><input type="radio" name="formule" value="Journée" data-prix="55"><span><b>Journée</b>55 €</span></label>
+      <label><input type="radio" name="formule" value="Week-end" data-prix="95"><span><b>Week-end</b>95 €</span></label>
+    </fieldset>
+    <fieldset><legend>Quel jour ? <small>dates d'exemple</small></legend><div class="jours" id="jours-four"></div></fieldset>
+    <button class="btn large" type="submit">Demander cette date, <span id="prix-four">45 €</span></button>
+    <p class="note">Démonstration : rien n'est envoyé. Caution, horaires de retrait et de retour à préciser par la boutique.</p>
+  </form>
+</section>
+<section class="avec"><div><h2>Et pour garnir ?</h2><p>Huile, sauce, une bouteille et la roulette : le coffret soirée pizza se retire en même temps que le four.</p><a class="btn sombre" href="coffret.html?coffret=pizza">Ouvrir ce coffret</a></div><div class="i-rang"><span data-dessin="rouge"></span><span data-dessin="huile"></span><span data-dessin="sauce"></span><span data-dessin="roulette"></span></div></section>
+<dialog id="recap-four" aria-labelledby="f-t"><h2 id="f-t">Votre demande</h2><p class="r-maq">C'est une maquette : rien n'a été réservé ni envoyé.</p><p class="grand" id="four-txt"></p><p>Pour réserver pour de vrai, appelez la boutique au 04 26 65 06 37.</p><p class="actions"><button type="button" class="btn" data-fermer>Fermer</button></p></dialog>
+</main>
+<footer class="pied">
+  <p class="p-nom">The Gastronomie House</p>
+  <div class="p-in">
+    <p>36 cours de la Liberté<br>69003 Lyon</p>
+    <p><a href="tel:+33426650637">04 26 65 06 37</a><br><a href="mailto:contact@the-gastronomie-house.com">contact@the-gastronomie-house.com</a></p>
+    <p><a href="https://www.instagram.com/thegastronomiehouselyon3" target="_blank" rel="noopener noreferrer">Instagram</a><br><a href="https://www.facebook.com/thegastronomiehouse" target="_blank" rel="noopener noreferrer">Facebook</a></p>
+  </div>
+  <p class="p-maq">Maquette proposée par Deweto. Ce n'est pas le site officiel de The Gastronomie House. Aucune commande n'est prise, aucun paiement n'est demandé. L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
