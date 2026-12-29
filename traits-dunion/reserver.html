@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Réserver un livre, librairie Traits d'Union (maquette)</title>
+<meta name="description" content="Maquette : réserver un livre à retirer à la librairie Traits d'Union, Lyon 7e. Rien n'est envoyé.">
+<meta name="theme-color" content="#F4F0E6">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<p class="avis"><b>Maquette préparée par Deweto : pas le site officiel de la librairie Traits d'Union.</b> Visuels d'exemple, horaires à confirmer, rien n'est envoyé.</p>
+<header class="tete">
+  <div class="tete-in">
+    <a class="nom" href="index.html" aria-label="Librairie Traits d'Union, accueil"><span class="barre-nom" aria-hidden="true"></span>Traits d'Union</a>
+    <nav aria-label="Navigation principale"><a href="reserver.html" aria-current="page">Réserver un livre</a><a href="librairie.html">La librairie</a><a href="contact.html">Contact</a></nav>
+    <a class="btn btn-verm btn-petit" href="reserver.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 7h7"/></svg>Réserver</a>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="sec" data-reservation style="padding-top:40px">
+  <div class="intro">
+    <p class="mono" style="color:var(--verm-f)">Retrait en librairie</p>
+    <h1 style="font-size:clamp(2.6rem,9vw,4.6rem);margin-top:12px">Réserver un livre</h1>
+    <p>Donnez le titre. La librairie vous prévient quand il vous attend au 61 rue des Girondins.</p>
+  </div>
+  <div class="resa">
+    <div>
+      <div class="form-bloc">
+        <h2><span class="num">01</span>Le ou les livres</h2>
+        <div data-livres>
+          <div class="livre">
+            <div class="champ"><label for="titre-1">Titre</label><input id="titre-1" autocomplete="off"></div>
+            <div class="grille-champs">
+              <div class="champ"><label for="auteur-1">Auteur <small>(si vous l'avez)</small></label><input id="auteur-1" autocomplete="off"></div>
+              <div class="champ"><label for="isbn-1">Éditeur ou ISBN <small>(facultatif)</small></label><input id="isbn-1" autocomplete="off"></div>
+            </div>
+          </div>
+        </div>
+        <button class="ajouter" type="button" data-ajouter>+ Ajouter un autre livre</button>
+      </div>
+      <div class="form-bloc">
+        <h2><span class="num">02</span>Vos coordonnées</h2>
+        <div class="grille-champs">
+          <div class="champ"><label for="nom">Prénom et nom</label><input id="nom" autocomplete="name"></div>
+          <div class="champ"><label for="joindre">Téléphone ou mail</label><input id="joindre" autocomplete="email"></div>
+        </div>
+        <p style="font-weight:700;font-size:.95rem;margin-top:16px">Être prévenu par</p>
+        <div class="puces" role="radiogroup" aria-label="Être prévenu par"><label class="puce"><input type="radio" name="prevenir" value="SMS"><span>SMS</span></label><label class="puce"><input type="radio" name="prevenir" value="Mail"><span>Mail</span></label><label class="puce"><input type="radio" name="prevenir" value="Appel"><span>Appel</span></label></div>
+        <div class="champ" style="margin-top:18px"><label for="mot">Un mot pour la librairie <small>(facultatif)</small></label><textarea id="mot" placeholder="Une édition précise, un livre à offrir…"></textarea></div>
+      </div>
+    </div>
+    <aside class="fiche" aria-labelledby="t-fiche">
+      <p class="mono">Fiche de réservation</p>
+      <h2 id="t-fiche">Vos livres</h2>
+      <ol data-fiche-liste></ol>
+      <p class="vide" data-fiche-vide>Aucun titre pour l'instant.</p>
+      <dl>
+        <dt>Retrait</dt><dd>61 rue des Girondins</dd>
+        <dt>Prévenu par</dt><dd data-f-prev></dd>
+        <dt>Horaires</dt><dd>Lun. au sam., 9&nbsp;h&nbsp;30-19&nbsp;h</dd>
+      </dl>
+      <button class="btn btn-verm" type="button" data-envoyer>Envoyer la réservation</button>
+      <p class="erreur" data-erreur role="alert"></p>
+      <p class="confirme" data-confirme role="status">Maquette : rien n'est envoyé. Sur votre vrai site, la réservation vous arriverait par mail, et vous prévenez le client quand le livre est là.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="pied">
+  <div class="sec">
+    <div>
+      <a class="nom" href="index.html"><span class="barre-nom" aria-hidden="true"></span>Traits d'Union</a>
+      <p style="margin-top:12px">Librairie de quartier à Lyon 7e.</p>
+    </div>
+    <div>
+      <p><a href="https://www.openstreetmap.org/node/12382860978" rel="noopener noreferrer">61 rue des Girondins<br>69007 Lyon</a></p>
+      <p style="margin-top:10px"><a href="tel:+33982700007">09 82 70 00 07</a><br><a href="mailto:salut@librairietraitsdunion.fr">salut@librairietraitsdunion.fr</a></p>
+    </div>
+    <div>
+      <p>Du lundi au samedi<br>9&nbsp;h&nbsp;30-19&nbsp;h<br><span style="opacity:.7">Horaires à confirmer</span></p>
+    </div>
+    <p class="deweto">Maquette proposée par Deweto, pas le site officiel de la librairie Traits d'Union. Rien n'est envoyé ni payé depuis cette page.</p>
+  </div>
+</footer>
+<nav class="barre" aria-label="Actions rapides">
+  <a class="b1" href="tel:+33982700007"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>Appeler</a>
+  <a class="b2" href="reserver.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 7h7"/></svg>Réserver un livre</a>
+</nav>
+<script src="site.js"></script>
+</body>
+</html>
