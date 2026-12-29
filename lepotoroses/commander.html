@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Commander un bouquet, Le Pot O roses (maquette)</title>
+<meta name="description" content="Maquette : commande de bouquet à retirer au Pot O roses, Sathonay-Camp. Rien n'est envoyé.">
+<meta name="theme-color" content="#FBF4EC">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<p class="avis"><b>Maquette préparée par Deweto : pas le site officiel du Pot O roses.</b> Photos d'exemple, horaires à confirmer, rien n'est envoyé.</p>
+<header class="tete">
+  <div class="tete-in">
+    <a class="nom" href="index.html" aria-label="Le Pot O roses, accueil"><img src="img/pot.svg" alt="" width="30" height="30"><span>Le Pot <i>O</i> roses</span></a>
+    <nav aria-label="Navigation principale"><a href="commander.html" aria-current="page">Commander</a><a href="boutique.html">La boutique</a><a href="contact.html">Contact</a></nav>
+    <a class="btn btn-terre btn-petit" href="commander.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H7.1a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M8.5 9 12 4l3.5 5"/></svg>Commander <span class="compte" data-compte data-vide>0</span></a>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="sec" data-commande style="padding-top:40px">
+  <div class="intro">
+    <p class="surtitre">Retrait en boutique</p>
+    <h1 style="font-size:clamp(2.4rem,8vw,4rem)">Commander un bouquet</h1>
+    <p>Choisissez ce qui vous fait envie, puis le jour et l'heure de passage boulevard Castellane.</p>
+  </div>
+  <div class="cmd">
+    <div>
+      <div class="etape" style="margin-top:0"><h3><b>1</b>Votre commande</h3>
+        <div class="produits">
+      <article class="produit" data-produit="bouquet" data-nom="Bouquet">
+        <div class="dessin"><img src="img/bouquet.svg" alt="" width="66" height="66"></div>
+        <div><h3>Bouquet <span class="etiquette">Exemple</span></h3><p>Fleurs coupées, composé selon vos couleurs.</p></div>
+        <div class="qte"><span class="prix">Prix en boutique</span><span class="stepper"><button type="button" aria-label="Retirer un bouquet" data-moins>−</button><output aria-live="polite">0</output><button type="button" aria-label="Ajouter un bouquet" data-plus>+</button></span></div>
+      </article>
+      <article class="produit" data-produit="plante" data-nom="Plante">
+        <div class="dessin"><img src="img/plante.svg" alt="" width="66" height="66"></div>
+        <div><h3>Plante <span class="etiquette">Exemple</span></h3><p>Une plante en pot.</p></div>
+        <div class="qte"><span class="prix">Prix en boutique</span><span class="stepper"><button type="button" aria-label="Retirer un plante" data-moins>−</button><output aria-live="polite">0</output><button type="button" aria-label="Ajouter un plante" data-plus>+</button></span></div>
+      </article>
+      <article class="produit" data-produit="compo" data-nom="Composition">
+        <div class="dessin"><img src="img/compo.svg" alt="" width="66" height="66"></div>
+        <div><h3>Composition <span class="etiquette">Exemple</span></h3><p>Des fleurs arrangées dans un contenant.</p></div>
+        <div class="qte"><span class="prix">Prix en boutique</span><span class="stepper"><button type="button" aria-label="Retirer un composition" data-moins>−</button><output aria-live="polite">0</output><button type="button" aria-label="Ajouter un composition" data-plus>+</button></span></div>
+      </article>
+        </div>
+      </div>
+      <div class="etape"><h3><b>2</b>Vos envies</h3>
+        <div class="puces" role="radiogroup" aria-label="Couleurs"><label class="puce"><input type="radio" name="couleur" value="Tons doux"><span>Tons doux</span></label><label class="puce"><input type="radio" name="couleur" value="Couleurs vives"><span>Couleurs vives</span></label><label class="puce"><input type="radio" name="couleur" value="Blanc et vert"><span>Blanc et vert</span></label><label class="puce"><input type="radio" name="couleur" value="Au choix de la fleuriste"><span>Au choix de la fleuriste</span></label></div>
+        <div class="champ"><label for="budget">Budget <small>(facultatif, en euros)</small></label><input id="budget" type="number" inputmode="numeric" min="0" placeholder="Votre budget"></div>
+      </div>
+      <div class="etape"><h3><b>3</b>Jour et heure de retrait</h3>
+        <div class="puces" role="radiogroup" aria-label="Jour de retrait" data-jours></div>
+        <p style="color:var(--doux);font-size:.9rem;margin:12px 0">Du mardi au vendredi, selon les horaires connus (à confirmer).</p>
+        <div class="puces" role="radiogroup" aria-label="Heure de retrait"><label class="puce"><input type="radio" name="heure" value="9&nbsp;h-10&nbsp;h"><span>9&nbsp;h-10&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="10&nbsp;h-11&nbsp;h"><span>10&nbsp;h-11&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="11&nbsp;h-12&nbsp;h"><span>11&nbsp;h-12&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="14&nbsp;h-15&nbsp;h"><span>14&nbsp;h-15&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="15&nbsp;h-16&nbsp;h"><span>15&nbsp;h-16&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="16&nbsp;h-17&nbsp;h"><span>16&nbsp;h-17&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="17&nbsp;h-18&nbsp;h"><span>17&nbsp;h-18&nbsp;h</span></label><label class="puce"><input type="radio" name="heure" value="18&nbsp;h-19&nbsp;h"><span>18&nbsp;h-19&nbsp;h</span></label></div>
+      </div>
+      <div class="etape"><h3><b>4</b>Vos coordonnées</h3>
+        <div class="grille-champs">
+          <div class="champ"><label for="nom">Prénom et nom</label><input id="nom" autocomplete="name"></div>
+          <div class="champ"><label for="tel">Téléphone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"></div>
+        </div>
+        <div class="champ"><label for="carte">Un mot pour la carte <small>(facultatif)</small></label><textarea id="carte"></textarea></div>
+      </div>
+    </div>
+    <aside class="recap" aria-labelledby="t-recap">
+      <h3 id="t-recap">Votre commande</h3>
+      <p class="vide" data-vide-recap>Rien pour l'instant. Ajoutez un bouquet, une plante ou une composition.</p>
+      <ul data-liste></ul>
+      <dl>
+        <dt>Couleurs</dt><dd data-r-couleur></dd>
+        <dt>Jour</dt><dd data-r-jour></dd>
+        <dt>Heure</dt><dd data-r-heure></dd>
+        <dt>Retrait</dt><dd>Boulevard Castellane</dd>
+        <dt>Prix</dt><dd>En boutique</dd>
+      </dl>
+      <button class="btn btn-terre" type="button" data-envoyer>Envoyer la demande</button>
+      <p class="erreur" data-erreur role="alert"></p>
+      <p class="confirme" data-confirme role="status">Maquette : rien n'est envoyé. Sur votre vrai site, la demande vous arriverait par mail avec le jour et l'heure de retrait. Le paiement, en boutique ou en ligne, se décide avec vous.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="pied">
+  <div class="sec">
+    <div>
+      <a class="nom" href="index.html"><span>Le Pot <i>O</i> roses</span></a>
+      <p style="margin-top:12px">Fleuriste à Sathonay-Camp, aux portes de Lyon.</p>
+    </div>
+    <div>
+      <p><a href="https://www.openstreetmap.org/node/10313012383" rel="noopener noreferrer">Boulevard Castellane<br>69580 Sathonay-Camp</a></p>
+      <p style="margin-top:10px"><a href="tel:+33478694149">04 78 69 41 49</a><br><a href="mailto:bonjour@lepotoroses.fr">bonjour@lepotoroses.fr</a></p>
+    </div>
+    <div>
+      <p>Du mardi au vendredi<br>9&nbsp;h-12&nbsp;h et 14&nbsp;h-19&nbsp;h<br><span style="opacity:.7">Horaires à confirmer, autres jours à préciser</span></p>
+    </div>
+    <p class="deweto">Maquette proposée par Deweto, pas le site officiel du Pot O roses. Rien n'est envoyé ni payé depuis cette page.</p>
+  </div>
+</footer>
+<nav class="barre" aria-label="Actions rapides">
+  <a class="b1" href="tel:+33478694149"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>Appeler</a>
+  <a class="b2" href="commander.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.6 10.2a1.5 1.5 0 0 1-1.5 1.3H7.1a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M8.5 9 12 4l3.5 5"/></svg>Commander <span class="compte" data-compte data-vide>0</span></a>
+</nav>
+<script src="site.js"></script>
+</body>
+</html>
