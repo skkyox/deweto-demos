@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Prendre rendez-vous, Thaï Détente Lyon (maquette)</title>
+<meta name="description" content="Maquette de site proposée par Deweto pour Thaï Détente. Ce n'est pas le site officiel. Démonstration de prise de rendez-vous, rien n'est envoyé.">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<p class="avis"><b>Maquette proposée par Deweto : pas le site officiel de Thaï Détente.</b> Photos d'exemple, tarifs et horaires à confirmer, rien n'est envoyé.</p>
+<header class="tete">
+  <div class="tete-in">
+    <a class="nom" href="index.html" aria-label="Thaï Détente, accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(0 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(72 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(144 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(216 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(288 12 12)"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>Thaï Détente</a>
+    <nav aria-label="Navigation principale"><a href="salons.html">Les salons</a><a href="massages.html">Les massages</a><a href="contact.html">Contact</a></nav>
+    <a class="btn btn-brun btn-petit" href="reserver.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Rendez-vous</a>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="page-tete">
+  <div class="sec">
+    <p class="surtitre">Rendez-vous <span class="etiquette">Démonstration</span></p>
+    <h1>Prendre rendez-vous</h1>
+    <div class="filet" aria-hidden="true"><span></span></div>
+    <p>Choisissez le salon, le massage et l'heure. Le salon vous rappelle ou vous écrit pour confirmer.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:24px">
+  <div class="resa" data-resa>
+    <fieldset class="etape">
+      <legend><b>1</b>Le salon</legend>
+      <div class="choix salon-choix">
+        <label><input type="radio" name="salon" value="7e"><span><b>7e</b><small>10 rue de Bonald</small></span></label>
+        <label><input type="radio" name="salon" value="6e"><span><b>6e</b><small>15 rue Professeur Weill</small></span></label>
+      </div>
+    </fieldset>
+    <fieldset class="etape">
+      <legend><b>2</b>Le massage</legend>
+      <div class="choix">
+        <label><input type="radio" name="massage" value="Thaï traditionnel" data-durees="1 h:65,1 h 30:85,2 h:110"><span>Thaï traditionnel</span></label>
+        <label><input type="radio" name="massage" value="Aux huiles" data-durees="1 h:65,1 h 30:90,2 h:110"><span>Aux huiles</span></label>
+        <label><input type="radio" name="massage" value="Crânien ou dos" data-durees="30 min:35"><span>Crânien ou dos</span></label>
+        <label><input type="radio" name="massage" value="Duo" data-durees="1 h:110,1 h 30:150,2 h:200"><span>Duo</span></label>
+      </div>
+      <p style="margin-top:18px;font-weight:600;font-size:.9375rem">Durée</p>
+      <div class="choix" data-durees-liste>
+        <label><input type="radio" name="duree" value="1 h"><span>1 h<small>65 €</small></span></label><label><input type="radio" name="duree" value="1 h 30"><span>1 h 30<small>85 €</small></span></label><label><input type="radio" name="duree" value="2 h"><span>2 h<small>110 €</small></span></label>
+      </div>
+    </fieldset>
+    <fieldset class="etape">
+      <legend><b>3</b>Le jour et l'heure</legend>
+      <div class="choix" data-jours>
+        <label><input type="radio" name="jour" value="Lundi"><span>Lundi</span></label><label><input type="radio" name="jour" value="Mardi"><span>Mardi</span></label><label><input type="radio" name="jour" value="Mercredi"><span>Mercredi</span></label><label><input type="radio" name="jour" value="Jeudi"><span>Jeudi</span></label><label><input type="radio" name="jour" value="Vendredi"><span>Vendredi</span></label><label><input type="radio" name="jour" value="Samedi"><span>Samedi</span></label>
+      </div>
+      <p style="margin-top:18px;font-weight:600;font-size:.9375rem">Heure <span class="etiquette">Créneaux d'exemple</span></p>
+      <div class="choix">
+        <label><input type="radio" name="heure" value="10:00"><span>10 h</span></label><label><input type="radio" name="heure" value="11:00"><span>11 h</span></label><label><input type="radio" name="heure" value="12:00"><span>12 h</span></label><label><input type="radio" name="heure" value="14:00"><span>14 h</span></label><label><input type="radio" name="heure" value="15:00"><span>15 h</span></label><label><input type="radio" name="heure" value="16:00"><span>16 h</span></label><label><input type="radio" name="heure" value="17:00"><span>17 h</span></label><label><input type="radio" name="heure" value="18:00"><span>18 h</span></label>
+      </div>
+    </fieldset>
+    <div class="etape">
+      <h2><b>4</b>Vos coordonnées</h2>
+      <div class="champ"><label for="prenom">Prénom et nom</label><input id="prenom" type="text" autocomplete="name"></div>
+      <div class="champ"><label for="tel">Téléphone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"></div>
+      <div class="champ"><label for="msg">Un mot pour le salon <small style="font-weight:400;color:var(--gris)">(facultatif)</small></label><textarea id="msg"></textarea></div>
+    </div>
+    <aside class="recap" aria-labelledby="t-recap">
+      <h2 id="t-recap">Votre demande</h2>
+      <dl>
+        <dt>Salon</dt><dd data-r="salon">À choisir</dd>
+        <dt>Massage</dt><dd data-r="massage">À choisir</dd>
+        <dt>Durée</dt><dd data-r="duree">À choisir</dd>
+        <dt>Jour</dt><dd data-r="jour">À choisir</dd>
+        <dt>Heure</dt><dd data-r="heure">À choisir</dd>
+        <dt>Tarif</dt><dd data-r="prix">Selon le massage</dd>
+      </dl>
+      <button class="btn btn-brun btn-large" type="button" data-factice aria-controls="retour" style="background:#FFF8EC;color:var(--teck);border-color:#FFF8EC">Envoyer la demande</button>
+      <p class="retour" id="retour" tabindex="-1" role="status">Maquette : rien n'est envoyé. Sur votre site, la demande arriverait au salon choisi par mail ou par SMS, et vous confirmez le créneau au client.</p>
+      <p class="note">Tarifs à confirmer. Le rendez-vous n'est pris qu'après confirmation du salon.</p>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer class="pied">
+  <div class="sec">
+    <div>
+      <a class="nom" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(0 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(72 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(144 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(216 12 12)"/><ellipse cx="12" cy="6.8" rx="2.9" ry="4.6" transform="rotate(288 12 12)"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg>Thaï Détente</a>
+      <p style="margin-top:12px">Massage thaïlandais traditionnel, deux salons à Lyon. Uniquement sur rendez-vous.</p>
+    </div>
+    <div>
+      <h3>Salon 7e</h3>
+      <p><a href="https://www.openstreetmap.org/node/5188452468" rel="noopener noreferrer">10 rue de Bonald<br>69007 Lyon</a></p>
+      <p style="margin-top:8px"><a href="tel:+33760888838">07 60 88 88 38</a><br><a href="mailto:thai.detente@gmail.com">thai.detente@gmail.com</a></p>
+    </div>
+    <div>
+      <h3>Salon 6e</h3>
+      <p><a href="https://www.openstreetmap.org/node/11704223575" rel="noopener noreferrer">15 rue Professeur Weill<br>69006 Lyon</a></p>
+      <p style="margin-top:8px"><a href="tel:+33769009496">07 69 00 94 96</a><br><a href="mailto:thaidetentelyon6@gmail.com">thaidetentelyon6@<wbr>gmail.com</a></p>
+    </div>
+    <div>
+      <h3>Horaires</h3>
+      <p>Lundi au samedi<br>10&nbsp;h-20&nbsp;h<br>Dimanche fermé<br><span style="opacity:.7">À confirmer</span></p>
+    </div>
+    <p class="deweto">Maquette proposée par Deweto, pas le site officiel de Thaï Détente. Rien n'est envoyé ni payé depuis cette page. Photos d'exemple (Wikimedia Commons) : fleurs de frangipanier par Basile Morin, CC BY-SA 4.0 ; fleur sur briques par Vee Satayamas, CC BY 4.0. Plans : © contributeurs OpenStreetMap.</p>
+  </div>
+</footer>
+<nav class="barre" aria-label="Actions rapides">
+  <a class="b1" href="reserver.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Prendre rendez-vous</a>
+  <a class="b2" href="contact.html#appeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>Appeler</a>
+</nav>
+<script src="site.js"></script>
+</body>
+</html>
